@@ -11,7 +11,7 @@ Built for teams. Curators configure libraries, users and engines; Visitors brows
 
 Libraries and their caches are separate, so you can keep thumbnails and animated previews on SSD or NVMe while the raw elements live on high-capacity storage.
 
-Compatible with Nuke 15, 16 and 17, on PySide2 and PySide6. Development and testing focused on Nuke 17.
+Compatible with Nuke 15, 16 and 17, on PySide2 and PySide6. Development and testing focused on Nuke 17 versions.
 
 Apache 2.0 · [Third-party licenses](THIRD_PARTY_LICENSES.md)
 
