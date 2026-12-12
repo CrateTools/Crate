@@ -183,6 +183,10 @@ Crate Camera module would not exist in its current form without those projects. 
 
 ## In the News
 
+CompositingMentor - Compositing Digest #002 by Tony Lyons
+
+https://compositingmentor.substack.com/p/compositing-digest-002
+
 Radiance Fields Article on Crate 2
 
 https://radiancefields.com/crate-2.0.2-brings-gaussian-splat-conversion-into-nuke
